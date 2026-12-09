@@ -1,5 +1,7 @@
 # nw-predictor
 
+<!-- codemap:kosten -->[![KI-Kosten](https://github.com/Netdoc64/nw-predictor/raw/zaehler/kosten.svg)](https://github.com/Netdoc64/nw-predictor/blob/zaehler/kosten.json)
+
 Registry-getriebener Trading-Predictor: die Rechenwege stehen nicht im Code,
 sondern in einer Registry — vertikal (was baut worauf auf), horizontal (für
 welche Märkte) und strategisch (welche Haltung). Eine Zustandsmaschine je Markt
