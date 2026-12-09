@@ -1,0 +1,19 @@
+{
+  "format": "codemap-kosten",
+  "version": 1,
+  "repo": "Netdoc64/nw-predictor",
+  "waehrung": "USD",
+  "basis": "Listenpreise",
+  "summe": 10.22,
+  "prs": 6,
+  "jePr": {
+    "2": 0.47,
+    "3": 0.71,
+    "5": 0.66,
+    "6": 0.86,
+    "7": 1.49,
+    "8": 2.91
+  },
+  "ohnePr": 3.12,
+  "stand": "2026-12-09T11:59:44.268Z"
+}
